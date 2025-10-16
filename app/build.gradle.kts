@@ -4,6 +4,7 @@ plugins {
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.androidx.room)
     alias(libs.plugins.ksp)
+    alias(libs.plugins.hilt)
 }
 
 android {
@@ -62,7 +63,7 @@ dependencies {
     debugImplementation(libs.androidx.ui.tooling)
     debugImplementation(libs.androidx.ui.test.manifest)
 
-    //Room
+    // Room
     implementation(libs.androidx.room.runtime)
     implementation(libs.androidx.room.ktx)
     ksp(libs.androidx.room.compiler)
@@ -71,4 +72,9 @@ dependencies {
     // Retrofit
     implementation(libs.com.squareup.retrofit)
     implementation(libs.com.squareup.retrofit.converter.gson)
+
+    // Hilt
+    implementation(libs.com.google.hilt.android)
+    ksp(libs.com.google.hilt.compiler)
+    implementation(libs.androidx.hilt.navigation.compose)
 }
