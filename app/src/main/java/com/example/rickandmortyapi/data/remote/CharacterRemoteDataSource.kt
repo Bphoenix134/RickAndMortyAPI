@@ -1,0 +1,22 @@
+package com.example.rickandmortyapi.data.remote
+
+import com.example.rickandmortyapi.data.remote.dto.CharacterDto
+import javax.inject.Inject
+
+class CharacterRemoteDataSource @Inject constructor(
+    private val api: RickAndMortyApi
+) {
+    suspend fun getCharacter(
+        page: Int?,
+        name: String?,
+        status: String?,
+        species: String?,
+        gender: String?
+    ): List<CharacterDto> {
+        return api.getListOfCharacters(page, name, status, species, gender).results
+    }
+
+    suspend fun getCharacterById(id: Int): CharacterDto {
+        return api.getCharacter(id)
+    }
+}
