@@ -77,4 +77,8 @@ dependencies {
     implementation(libs.com.google.hilt.android)
     ksp(libs.com.google.hilt.compiler)
     implementation(libs.androidx.hilt.navigation.compose)
+
+    // Paging3
+    implementation(libs.androidx.paging.runtime)
+    implementation(libs.androidx.paging.compose)
 }
