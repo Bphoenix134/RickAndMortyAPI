@@ -12,7 +12,7 @@ data class CharacterEntity(
     val species: String,
     val type: String,
     val gender: String,
-    @Embedded(prefix = "origin_") val origin: LocationEntity,
+    @Embedded(prefix = "origin_") val origin: OriginEntity,
     @Embedded(prefix = "location_") val location: LocationEntity,
     val image: String,
     val episode: String,
