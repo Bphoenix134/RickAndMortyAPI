@@ -7,7 +7,7 @@ data class CharacterDto(
     val species: String,
     val type: String?,
     val gender: String,
-    val origin: LocationDto,
+    val origin: OriginDto,
     val location: LocationDto,
     val image: String,
     val episode: List<String>,
