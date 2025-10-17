@@ -5,10 +5,11 @@ import com.example.rickandmortyapi.domain.model.Character
 import kotlinx.coroutines.flow.Flow
 
 interface CharacterRepository {
-    fun getCharacter(
+    fun getCharacters(
         name: String? = null,
         status: String? = null,
         species: String? = null,
+        type: String? = null,
         gender: String? = null
     ) : Flow<PagingData<Character>>
 

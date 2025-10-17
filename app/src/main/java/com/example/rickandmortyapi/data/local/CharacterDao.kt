@@ -1,5 +1,6 @@
 package com.example.rickandmortyapi.data.local
 
+import androidx.paging.PagingSource
 import androidx.room.Dao
 import androidx.room.Insert
 import androidx.room.OnConflictStrategy
@@ -10,10 +11,7 @@ import kotlinx.coroutines.flow.Flow
 @Dao
 interface CharacterDao {
     @Insert(onConflict = OnConflictStrategy.REPLACE)
-    suspend fun insertCharacters(characters: List<CharacterEntity>)
-
-    @Query("SELECT * FROM characters ORDER BY id ASC LIMIT :limit OFFSET :offset")
-    fun getPagedCharacters(offset: Int, limit: Int): Flow<List<CharacterEntity>>
+    suspend fun insertAll(characters: List<CharacterEntity>)
 
     @Query("""
         SELECT * FROM characters
@@ -24,17 +22,17 @@ interface CharacterDao {
         AND (:gender IS NULL OR gender = :gender)
         ORDER BY id ASC
     """)
-    fun getFilteredCharacters(
+    fun getCharactersPaging(
         name: String?,
         status: String?,
         species: String?,
         type: String?,
         gender: String?
-    ) : Flow<List<CharacterEntity>>
+    ) : PagingSource<Int, CharacterEntity>
 
     @Query("SELECT * FROM characters WHERE id = :id")
     suspend fun getCharactersById(id: Int): CharacterEntity?
 
    @Query("DELETE FROM characters")
-   suspend fun clearCharacters()
+   suspend fun clearAll()
 }

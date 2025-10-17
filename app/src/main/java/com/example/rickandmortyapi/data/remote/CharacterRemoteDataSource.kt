@@ -13,10 +13,10 @@ class CharacterRemoteDataSource @Inject constructor(
         species: String?,
         gender: String?
     ): List<CharacterDto> {
-        return api.getListOfCharacters(page, name, status, species, gender).results
+        return api.getCharacters(page, name, status, species, type, gender).results
     }
 
     suspend fun getCharacterById(id: Int): CharacterDto {
-        return api.getCharacter(id)
+        return api.getCharacterById(id)
     }
 }
