@@ -11,6 +11,7 @@ class CharacterRemoteDataSource @Inject constructor(
         name: String?,
         status: String?,
         species: String?,
+        type: String?,
         gender: String?
     ): List<CharacterDto> {
         return api.getCharacters(page, name, status, species, type, gender).results
