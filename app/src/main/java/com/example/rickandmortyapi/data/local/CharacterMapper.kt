@@ -3,12 +3,13 @@ package com.example.rickandmortyapi.data.local
 import com.example.rickandmortyapi.data.local.entity.CharacterEntity
 import com.example.rickandmortyapi.data.local.entity.LocationEntity
 import com.example.rickandmortyapi.data.local.entity.OriginEntity
+import com.example.rickandmortyapi.data.remote.dto.CharacterDto
 import com.google.gson.Gson
 import com.example.rickandmortyapi.domain.model.Character
 import com.example.rickandmortyapi.domain.model.Location
 import com.example.rickandmortyapi.domain.model.Origin
 
-fun CharacterDao.toEntity(): CharacterEntity {
+fun CharacterDto.toEntity(): CharacterEntity {
     return CharacterEntity(
         id = id,
         name = name,
@@ -34,8 +35,8 @@ fun CharacterEntity.toDomain(): Character {
         gender = gender,
         image = image,
         type = type,
-        origin = Origin(originName, originUrl),
-        location = Location(locationName, locationUrl),
+        origin = Origin(origin.name, origin.url),
+        location = Location(location.name, location.url),
         episode = Gson().fromJson(episode, Array<String>::class.java).toList(),
         url = url,
         created = created
