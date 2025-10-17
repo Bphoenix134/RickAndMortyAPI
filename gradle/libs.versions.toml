@@ -15,13 +15,13 @@ retrofit = "3.0.0"
 hilt = "2.57.1"
 hiltNavigation = "1.3.0"
 paging = "3.3.6"
+corountines = "1.9.0"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
 androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
-androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycleRuntimeKtx" }
 androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
 androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
 androidx-ui = { group = "androidx.compose.ui", name = "ui" }
@@ -35,7 +35,7 @@ androidx-material3 = { group = "androidx.compose.material3", name = "material3" 
 androidx-room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
 androidx-room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "room" }
 androidx-room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }
-com-google-code-gson = { group = "com.google.code.gson", name = "gson", version.ref = "gson" }
+androidx-room-paging = { group = "androidx.room", name = "room-paging", version.ref = "room" }
 # Retrofit
 com-squareup-retrofit = { group = "com.squareup.retrofit2", name = "retrofit", version.ref = "retrofit" }
 com-squareup-retrofit-converter-gson = { group = "com.squareup.retrofit2", name = "converter-gson", version.ref = "retrofit" }
@@ -46,7 +46,13 @@ androidx-hilt-navigation-compose = { group = "androidx.hilt", name = "hilt-navig
 # Paging3
 androidx-paging-runtime = { group = "androidx.paging", name = "paging-runtime", version.ref = "paging"}
 androidx-paging-compose = { group = "androidx.paging", name = "paging-compose", version.ref = "paging"}
-# = { group = "", name = "", version.ref = }
+androidx-paging-common = { group = "androidx.paging", name = "paging-common", version.ref = "paging"}
+# Coroutines and Flow
+androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycleRuntimeKtx" }
+org-jetbrains-kotlinx-coroutines-android = {group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "corountines" }
+# Gson
+com-google-code-gson = { group = "com.google.code.gson", name = "gson", version.ref = "gson" }
+# = { group = "", name = "", version.ref = "" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
