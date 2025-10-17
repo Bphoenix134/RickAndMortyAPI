@@ -1,4 +1,4 @@
-package com.example.rickandmortyapi.data.local
+package com.example.rickandmortyapi.data.mapper
 
 import com.example.rickandmortyapi.data.local.entity.CharacterEntity
 import com.example.rickandmortyapi.data.local.entity.LocationEntity
