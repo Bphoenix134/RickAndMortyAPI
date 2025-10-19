@@ -88,4 +88,7 @@ dependencies {
     // Coroutines and Flow
     implementation(libs.org.jetbrains.kotlinx.coroutines.android)
     implementation(libs.androidx.lifecycle.runtime.ktx)
+
+    // Coil
+    implementation(libs.io.coil.kt.compose)
 }
