@@ -3,5 +3,11 @@
     <string name="characters">Персонажи</string>
     <string name="search_characters">Поиск персонажей</string>
     <string name="not_data">Нет данных</string>
+    <string name="filters">Фильтры</string>
+    <string name="any">Любой</string>
+    <string name="status">Статус</string>
+    <string name="species">Вид</string>
+    <string name="type">Тип</string>
+    <string name="apply">Применить</string>
     <string name="a">a</string>
 </resources>
