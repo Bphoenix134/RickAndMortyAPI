@@ -1,4 +1,4 @@
-package com.example.rickandmortyapi.presentation.viewmodel
+package com.example.rickandmortyapi.presentation.viewmodel.state
 
 sealed class CharacterUiState {
     object Idle : CharacterUiState()
