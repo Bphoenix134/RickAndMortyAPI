@@ -3,5 +3,15 @@
     <string name="characters">Персонажи</string>
     <string name="search_characters">Поиск персонажей</string>
     <string name="not_data">Нет данных</string>
+    <string name="detail_of_character">Детали персонажа</string>
+    <string name="not_data_of_character">Нет данных о персонаже</string>
+    <string name="name">Имя</string>
+    <string name="status">Статус</string>
+    <string name="species">Вид</string>
+    <string name="type">Тип</string>
+    <string name="sex">Пол</string>
+    <string name="origin">Происхождение</string>
+    <string name="location">Местоположение</string>
+    <string name="episode">Эпизоды</string>
     <string name="a">a</string>
 </resources>
