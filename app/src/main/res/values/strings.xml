@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">RickAndMortyAPI</string>
+    <string name="characters">Персонажи</string>
+    <string name="search_characters">Поиск персонажей</string>
+    <string name="not_data">Нет данных</string>
+    <string name="a">a</string>
 </resources>
