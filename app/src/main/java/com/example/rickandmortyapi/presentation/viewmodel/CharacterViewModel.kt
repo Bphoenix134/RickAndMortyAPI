@@ -10,13 +10,13 @@ import com.example.rickandmortyapi.domain.model.Character
 import com.example.rickandmortyapi.domain.repository.CharacterRepository
 import com.example.rickandmortyapi.domain.usecase.GetCharacterByIdUseCase
 import com.example.rickandmortyapi.domain.usecase.GetCharactersUseCase
+import com.example.rickandmortyapi.presentation.viewmodel.state.CharacterUiState
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.FlowPreview
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
-import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
 import javax.inject.Inject
 
